@@ -1,4 +1,3 @@
-"""Synthetic boundary tests; these are not research experiments."""
 import copy
 import contextlib
 import io
