@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""Replay included real-artifact cases; preserve command output in a new run directory."""
 from datetime import datetime, timezone
 import json
 from pathlib import Path
