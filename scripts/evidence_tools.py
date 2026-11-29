@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""Read-only source inventory and mechanical claim checks. Python 3.10+ stdlib."""
 import argparse
 import csv
 from datetime import datetime, timezone
